@@ -1,0 +1,4 @@
+Invoking command in '/home/abctfd/rr_ws/build/display': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/abctfd/rr_ws/build/display -- -j32 -l32
+Invoked command in '/home/abctfd/rr_ws/build/display' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/abctfd/rr_ws/build/display -- -j32 -l32
+Invoking command in '/home/abctfd/rr_ws/build/display': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/abctfd/rr_ws/build/display
+Invoked command in '/home/abctfd/rr_ws/build/display' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/abctfd/rr_ws/build/display
